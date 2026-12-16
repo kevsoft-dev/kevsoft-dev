@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/kevsoft-dev/kevsoft-dev/blob/main/e2ff12a7-0052-4080-8f1e-77a898570034.jpeg" width="1200" alt="kevsoft-dev">
+  <img src="e3f66ae8-5c5e-485b-aa18-a5ec54031710.jpeg" width="1200" alt="kevsoft-dev">
 </p>
 
 # 🫟 kevsoft-dev
